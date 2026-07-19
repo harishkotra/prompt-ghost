@@ -101,7 +101,7 @@ prompt-ghost/
 ## Installation
 
 ```bash
-git clone <your-fork-url>
+git clone https://github.com/harishkotra/prompt-ghost.git
 cd prompt-ghost
 python -m venv .venv
 source .venv/bin/activate
@@ -312,4 +312,11 @@ Recommended practices:
 
 ## Credits
 
-PromptGhost is built on the Always On Memory Agent concept and preserves the base architecture while adding Digital Ghost ingestion, OpenAI-compatible runtime support, and a Streamlit Ghost Mode interface.
+PromptGhost is built on the [Always On Memory Agent concept](https://github.com/GoogleCloudPlatform/generative-ai/tree/main/gemini/agents/always-on-memory-agent) and preserves the base architecture while adding Digital Ghost ingestion, OpenAI-compatible runtime support, and a Streamlit Ghost Mode interface.
+
+#### Screenshots
+
+<img width="1741" height="1226" alt="Screenshot at Jul 19 23-20-45" src="https://github.com/user-attachments/assets/b71e61a3-9fee-4afb-8831-15d409b365df" />
+<img width="1346" height="821" alt="Screenshot at Jul 19 23-21-51" src="https://github.com/user-attachments/assets/ba75b80e-debf-4c2c-9ca2-6616da44c69b" />
+<img width="1696" height="775" alt="Screenshot at Jul 19 23-23-17" src="https://github.com/user-attachments/assets/5992379b-e380-4f50-bee5-bf56f3fc44c5" />
+<img width="1278" height="648" alt="Screenshot at Jul 19 23-24-22" src="https://github.com/user-attachments/assets/58e7389e-5a67-4706-846b-5027529de4f6" />
