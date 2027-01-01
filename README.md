@@ -320,3 +320,15 @@ PromptGhost is built on the [Always On Memory Agent concept](https://github.com/
 <img width="1346" height="821" alt="Screenshot at Jul 19 23-21-51" src="https://github.com/user-attachments/assets/ba75b80e-debf-4c2c-9ca2-6616da44c69b" />
 <img width="1696" height="775" alt="Screenshot at Jul 19 23-23-17" src="https://github.com/user-attachments/assets/5992379b-e380-4f50-bee5-bf56f3fc44c5" />
 <img width="1278" height="648" alt="Screenshot at Jul 19 23-24-22" src="https://github.com/user-attachments/assets/58e7389e-5a67-4706-846b-5027529de4f6" />
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
